@@ -55,7 +55,7 @@
                     <a href="#">Sua Conta</a>
                     <a href="#">Lista de Desejos</a>
                     <a href="#">Cartão Fidelidade</a>
-                    <a href="sobre.php">Sobre</a>
+                    <a href="sobre.html">Sobre</a>
                     <a href="#">Ajuda</a>
 
                 </nav>
@@ -79,9 +79,9 @@
                 <!-- MENU LATERAL -->
                 <aside class="home-sidebar">
 
-                    <form class="home-search" action="https://google.com" role="search">
+                    <form class="home-search" action="http://www.google.com.br/search" role="search" id="search-form">
 
-                        <label for="home-search-input">Busca</label>
+                        <label for= "home-search-input">Busca</label>
 
                         <div class="home-search-field">
 
@@ -125,14 +125,21 @@
 
                         <img
                             src="../ferramentas/mirrorfashion/img/destaque-home.png"
-                            alt="Modelo com visual moderno numa cidade à noite"
+                            alt="Modelo com visual moderno numa cidade à noite" class="hero-img ative"
                              
                         >
+                        <img src="../ferramentas/mirrorfashion/img/destaque-home-2.png" alt="" class="hero-img" >
+
+                        <button id="voltar"> < </button>
+                    
+                    <button id="ir"> > </button>
+
 
                         
 
                     </div>
 
+                    
                 </section>
 
 
@@ -401,9 +408,6 @@
     </section>
 
 </main>
- <script>
-    let p=document.querySelector("#copyright");
-    p.textContent= new Date().getFullYear()
- </script>
+ <script src="../assets/home.js"></script>
 </body>
 </html>
